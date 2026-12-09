@@ -18,6 +18,8 @@ heard of pharmacology.
   which is why the pooled number alone misleads. My proposed ranking loss tied plain BCE, and
   the repository reports it as a negative result.
 
+  <img src="https://raw.githubusercontent.com/AlaEren1/variantshift/main/assets/fig1_pooled_vs_within.png" alt="Pooled vs within-gene AUROC on held-out homology clusters" width="560">
+
 - **[herg-tdp-risk](https://github.com/AlaEren1/herg-tdp-risk)** — predicting hERG
   channel blockade from chemical structure, then testing whether that prediction actually
   ranks drugs by clinical torsades-de-pointes risk. It does not, on its own, and the
