@@ -10,6 +10,14 @@ heard of pharmacology.
 
 ### Selected work
 
+- **[variantshift](https://github.com/AlaEren1/variantshift)** — do fine-tuned protein language
+  models learn *variants* or just *genes*? LoRA-tuned ESM-2 on 62,727 ClinVar-derived missense
+  variants, evaluated on held-out MMseqs2 homology clusters, with within-gene AUROC reported
+  next to pooled AUROC and the ACMG PP3/BP4 evidence levels checked on unseen clusters.
+  A model that sees no mutation at all already scores 0.674 pooled AUROC (0.500 within-gene),
+  which is why the pooled number alone misleads. My proposed ranking loss tied plain BCE, and
+  the repository reports it as a negative result.
+
 - **[herg-tdp-risk](https://github.com/AlaEren1/herg-tdp-risk)** — predicting hERG
   channel blockade from chemical structure, then testing whether that prediction actually
   ranks drugs by clinical torsades-de-pointes risk. It does not, on its own, and the
@@ -17,6 +25,12 @@ heard of pharmacology.
   with measured difficulty, conformal prediction intervals with verified coverage, an
   applicability-domain analysis, a shuffled-label leakage control, and a CiPA panel
   evaluation with analogue- and document-level exclusion.
+
+- **[PerturbCFM](https://github.com/AlaEren1/PerturbCFM)** — prior-graph-conditioned,
+  minibatch optimal-transport flow matching for predicting single-cell responses to genetic
+  perturbations (virtual-cell modelling). One real-data run on Norman et al. 2019: on par
+  with the simple additive baseline on overall discrimination, not clearly better, and the
+  README lists where it loses.
 
 - **Petro AI** — operations and accounting automation for retail fuel stations. Founded
   it, built it, and it runs in production at three locations.
