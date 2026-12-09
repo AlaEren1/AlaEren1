@@ -37,6 +37,14 @@ heard of pharmacology.
 - **Petro AI** — operations and accounting automation for retail fuel stations. Founded
   it, built it, and it runs in production at three locations.
 
+### Certifications
+
+All on Coursera, each with a public verification link:
+
+- **[Machine Learning Specialization](https://coursera.org/verify/specialization/BM9W1RIXA5U7)** (3 courses) — DeepLearning.AI & Stanford Online, Andrew Ng · Jul 2026
+- **[AI for Medical Diagnosis](https://coursera.org/verify/75GBKFSE13BQ)** — DeepLearning.AI · Aug 2026
+- **[AI Materials](https://coursera.org/verify/J6O731QCUD07)** — KAIST · Jul 2026
+
 ### Currently learning
 
 PyTorch · cheminformatics (RDKit, molecular representations) · AWS (SageMaker, Bedrock,
